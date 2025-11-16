@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  backend:
+    build: ../backend
+    ports:
+      - "3000:3000"
+    environment:
+      - PY_SERVICE=http://barcode:5000
+    depends_on:
+      - barcode
+    volumes:
+      - ../public:/app/public
+      - ../barcode_service/output:/app/../barcode_service/output
+  barcode:
+    build: ../barcode_service
+    ports:
+      - "5000:5000"
+    volumes:
+      - ../barcode_service/output:/app/output

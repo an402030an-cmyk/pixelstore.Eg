@@ -1,0 +1,15 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إنشاء شهادة</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<main class="container"><section class="card form-card"><img src="assets/logo.png" class="logo-sm"><h1>إنشاء شهادة الضمان</h1>
+<form id="createForm">
+<label>اسم العميل<input name="clientName" required></label>
+<label>الموديل<input name="model" required></label>
+<label>الرقم التسلسلي<input name="serial" required></label>
+<label>تاريخ الشراء<input name="purchaseDate" type="date" required></label>
+<label>ملاحظات<textarea name="notes"></textarea></label>
+<button type="submit" class="btn">توليد الشهادة و الملفات</button>
+</form>
+<div id="status" class="status"></div>
+</section></main>
+<script src="js/create.js"></script></body></html>
